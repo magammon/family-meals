@@ -1,0 +1,12 @@
+{
+  "name": "family-meals",
+  "owner": { "name": "magammon" },
+  "metadata": { "description": "Claude Code plugins for planning family meals and doing the food shop." },
+  "plugins": [
+    {
+      "name": "meal-planner",
+      "source": "./plugins/meal-planner",
+      "description": "Plan the family's evening meals in Airtable and turn the plan into an Apple Reminders shopping list."
+    }
+  ]
+}

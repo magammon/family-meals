@@ -1,0 +1,3 @@
+.DS_Store
+meal-planner.json
+!plugins/*/skills/setup/templates/meal-planner.json

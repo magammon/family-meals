@@ -1,0 +1,8 @@
+{
+  "name": "meal-planner",
+  "version": "0.1.1",
+  "description": "Plan the family's evening meals in Airtable and turn the plan into an Apple Reminders shopping list.",
+  "author": { "name": "magammon" },
+  "license": "MIT",
+  "keywords": ["meal-planning", "airtable", "shopping-list", "reminders", "macos"]
+}

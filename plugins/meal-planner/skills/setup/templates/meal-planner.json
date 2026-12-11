@@ -1,0 +1,21 @@
+{
+  "household": {
+    "people": 4,
+    "timeZone": "Europe/London",
+    "bankHolidays": "england-and-wales"
+  },
+  "airtable": {
+    "baseId": "",
+    "planner": {
+      "tableId": "",
+      "fields": { "date": "", "meal": "", "status": "", "easyDay": "", "fromFreezer": "", "dayNotes": "" }
+    },
+    "recipes": {
+      "tableId": "",
+      "fields": { "name": "", "type": "", "protein": "", "handsOnTime": "", "difficulty": "", "serves": "", "ingredients": "", "method": "", "notes": "", "link": "" }
+    }
+  },
+  "reminders": { "list": "Food Shopping List" },
+  "review": { "imessageTo": null },
+  "appleNotesPlanPrefix": null
+}
